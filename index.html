@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 6 Media Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="siteHeader">
+    <h1>Week 6 Media Showcase</h1>
+    <p>A simple page showing an image, audio, and video.</p>
+  </header>
+
+  <main class="grid">
+
+ 
+    <section class="mediaCard">
+      <h2>Pixabay Image</h2>
+
+      <img
+        class="mediaImg"
+        src="https://cdn.pixabay.com/photo/2024/06/11/14/08/skyline-8823329_1280.jpg"
+        alt="Skyline buildings in Philadelphia"
+      />
+
+      <p class="links">
+        <a href="https://pixabay.com/photos/skyline-philadelphia-urban-city-8823329/" target="_blank">
+          Download Image (Pixabay)
+        </a>
+        <br />
+        Attribution:
+        <a href="https://pixabay.com/users/bruceemmerling-3368194/" target="_blank">BruceEmmerling</a>
+      </p>
+
+      <p class="desc">A skyline photo used to show a clean, high-quality image example.</p>
+    </section>
+
+    
+    <section class="mediaCard">
+      <h2>Pixabay Audio</h2>
+
+      
+      <audio controls class="mediaAudio">
+        <source src="city-ambience.mp3" type="audio/mpeg" />
+        
+      </audio>
+
+      <p class="links">
+        <a href="https://pixabay.com/sound-effects/city-20221217-104357-1-131984/" target="_blank">
+        
+        </a>
+        <br />
+        Attribution:
+        <a href="https://pixabay.com/users/kwon053-35733895/" target="_blank">kwon053</a>
+      </p>
+
+      <p class="desc">A short city ambience sound effect to demonstrate an embedded audio player.</p>
+    </section>
+
+    
+    <section class="mediaCard">
+      <h2>YouTube Video</h2>
+
+      <div class="videoWrap">
+        <iframe
+          src="https://www.youtube.com/embed/7xALolZzhSM"
+          title="Daredevil Official Trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="links">
+        <a href="https://www.youtube.com/watch?v=7xALolZzhSM" target="_blank">
+          Watch on YouTube
+        </a>
+      </p>
+
+      <p class="desc">The official Dare-Devil trailer from YouTube.</p>
+    </section>
+
+  </main>
+
+  <footer class="siteFooter">
+    <p>Week 6 Showcase • External CSS • Grid Layout</p>
+  </footer>
+
+</body>
+</html>
